@@ -6,7 +6,7 @@
 
 ## 中文
 
-在你的 AI 助手里用 [Yila](https://yila.ai) 做科研（[介绍页](https://yila.ai/zh/mcp)）：画能在 Yila 画布上接着改的科研图，查中英文文献、核验引用、按 2,800 多种格式排参考文献，把综述、PPT、海报这类整件事交给 Yila 跑。用的是你自己的 Yila 账号和积分，不需要 API 密钥。
+在你的 AI 助手里用 [Yila](https://yila.ai) 做科研（[介绍页](https://yila.ai/zh/mcp)）：画能在 Yila 画布上接着改的科研图，查中英文文献、核验引用、按 2,800 多种格式排参考文献，查基金立项和专利，把综述、PPT、海报这类整件事交给 Yila 跑。用的是你自己的 Yila 账号和积分，不需要 API 密钥。
 
 > **公测中。**功能和价格可能每周调整。遇到问题请在反馈群里说，或者提 [Issue](https://github.com/Yila-AI/yila-plugins/issues)。
 
@@ -27,6 +27,11 @@
 - 逐条核验参考文献：真实、信息有误（给出正确的年份或 DOI）、查无此文。
 - 按 2,800 多种格式排参考文献，中文默认 GB/T 7714。
 - 把论文存进“我的文献库”，把笔记存进项目。
+
+**查基金、查专利**
+
+- 查基金立项：国自然、国社科，以及 NIH、NSF、CORDIS 等海外资助机构。可以按关键词、负责人、单位、年份、学科和项目类别查，每次最多 15 个项目，带详情页链接。
+- 查中国和全球专利：按关键词、标题、申请人、发明人、IPC 分类号或公开号查，每次最多 20 件，带摘要、权利要求和法律状态；给公开号能拿到完整的权利要求。
 
 **整件事交给 Yila 跑**
 
@@ -53,7 +58,7 @@ Claude 网页版、ChatGPT 这类在云端连接的客户端还没有测试。
 
 ### 积分
 
-- 读论文、理解你的要求、写要点，用的是你自己 AI 助手的额度。Yila 只在这些成品上扣 Yila 积分，每次都告诉你扣了多少：画图或改图一般每张 300（图存进项目后才扣）；检索每个有结果的来源 30；核验每条 10；交给 Yila 的任务按实际用量扣，不超过你给的上限。查找、排版、文献库和笔记免费。
+- 读论文、理解你的要求、写要点，用的是你自己 AI 助手的额度。Yila 只在这些成品上扣 Yila 积分，每次都告诉你扣了多少：画图或改图一般每张 300（图存进项目后才扣）；检索文献每个有结果的来源 30；查专利查到了每次 30；核验每条 10；交给 Yila 的任务按实际用量扣，不超过你给的上限。查找、排版、文献库和笔记免费。查基金不扣积分，用的是你在 Yila 基金库的每日搜索次数，和网站共用。
 - 同一个请求只扣一次；失败或取消的任务不扣积分。
 - 画出的图存在你自己的 Yila 账号里，在网页上能接着看、接着改。
 
@@ -63,7 +68,7 @@ Claude 网页版、ChatGPT 这类在云端连接的客户端还没有测试。
 .agents/plugins/marketplace.json   Codex 插件市场清单
 .claude-plugin/marketplace.json    Claude Code 插件市场清单
 AGENTS.md                          给“一句话安装”读的安装说明
-plugins/yila/                      插件本体：MCP 地址、图标和 5 篇 skill
+plugins/yila/                      插件本体：MCP 地址、图标和 6 篇 skill
 connectors/workbuddy/              WorkBuddy 连接器包（草稿）
 ```
 
@@ -79,7 +84,7 @@ connectors/workbuddy/              WorkBuddy 连接器包（草稿）
 
 ## English
 
-Use [Yila](https://yila.ai) for research inside your AI agent ([overview](https://yila.ai/mcp)): draw scientific figures you keep editing on the Yila canvas, search English and Chinese literature, check references and format them in 2,800+ styles, and hand whole jobs such as a review, a deck or a poster to Yila. It uses your own Yila account and credits. No API key needed.
+Use [Yila](https://yila.ai) for research inside your AI agent ([overview](https://yila.ai/mcp)): draw scientific figures you keep editing on the Yila canvas, search English and Chinese literature, check references and format them in 2,800+ styles, look up funded grants and patents, and hand whole jobs such as a review, a deck or a poster to Yila. It uses your own Yila account and credits. No API key needed.
 
 > **Public beta.** Features and prices may change weekly. Report problems in the feedback group or open an [issue](https://github.com/Yila-AI/yila-plugins/issues).
 
@@ -100,6 +105,11 @@ Use [Yila](https://yila.ai) for research inside your AI agent ([overview](https:
 - Check every reference: real, details wrong (with the correct year or DOI), or not found.
 - Format references in 2,800+ styles, GB/T 7714 by default for Chinese.
 - Save papers to My Library and notes to the project.
+
+**Grants and patents**
+
+- Find funded grants: NSFC and NSSFC in China, and funders worldwide such as NIH, NSF and CORDIS. Search by key terms, investigator, institution, year, subject or scheme; up to 15 projects a search, each with a link to its page.
+- Search Chinese and worldwide patents by key terms, title, applicant, inventor, IPC code or publication number; up to 20 a search, with abstracts, claims and legal status. A publication number returns the full claims.
 
 **Hand whole jobs to Yila**
 
@@ -126,7 +136,7 @@ Cloud-connected clients such as Claude on the web and ChatGPT have not been test
 
 ### Credits
 
-- Reading papers, understanding your request and writing the outline use your own agent's quota. Yila charges Yila credits only for these results, and every result says what it charged: a figure or figure edit usually 300 (only once it is saved in your project); a search 30 for each source that returns papers; a reference check 10 each; a task handed to Yila by actual usage, never above the cap you set. Lookup, formatting, the library and notes are free.
+- Reading papers, understanding your request and writing the outline use your own agent's quota. Yila charges Yila credits only for these results, and every result says what it charged: a figure or figure edit usually 300 (only once it is saved in your project); a literature search 30 for each source that returns papers; a patent search 30 when it finds patents; a reference check 10 each; a task handed to Yila by actual usage, never above the cap you set. Lookup, formatting, the library and notes are free. A grant search costs no credits; it uses your daily searches in the Yila grants library, shared with the website.
 - The same request is never charged twice; failed or cancelled jobs charge nothing.
 - Your figures stay in your own Yila account, ready to view and continue on the web.
 
@@ -136,7 +146,7 @@ Cloud-connected clients such as Claude on the web and ChatGPT have not been test
 .agents/plugins/marketplace.json   Codex plugin marketplace
 .claude-plugin/marketplace.json    Claude Code plugin marketplace
 AGENTS.md                          Install instructions for the one-line install
-plugins/yila/                      The plugin: MCP server URL, icon and 5 skills
+plugins/yila/                      The plugin: MCP server URL, icon and 6 skills
 connectors/workbuddy/              WorkBuddy connector package (draft)
 ```
 
