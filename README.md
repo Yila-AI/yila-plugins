@@ -49,7 +49,7 @@
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Codex**       | `codex plugin marketplace add Yila-AI/yila-plugins`，再 `codex plugin add yila@yila-plugins`<br>只要连接、不要 skill：`codex mcp add yila --url https://yila.ai/api/mcp` |
 | **Claude Code** | `claude plugin marketplace add Yila-AI/yila-plugins`，再 `claude plugin install yila@yila-plugins`<br>只要连接：`claude mcp add --transport http yila https://yila.ai/api/mcp` |
-| **WorkBuddy**   | 连接器 → 自定义连接器 → 配置 MCP，粘贴：`{"mcpServers":{"yila":{"type":"streamableHttp","url":"https://yila.ai/api/mcp"}}}`                                               |
+| **WorkBuddy**   | 连接器 → 自定义连接器 → 配置 MCP，粘贴：`{"mcpServers":{"yila":{"type":"http","url":"https://yila.ai/api/mcp"}}}`                                               |
 | **其他客户端**  | 添加一个 HTTP 类型的远程 MCP 服务器，地址同上                                                                                                                                |
 
 第一次使用时，浏览器会打开 Yila 的登录和授权页：确认账号，点“允许”。之后在 Yila 网站的“设置 → 已连接的 Agent”里能看到每个 Agent 近 30 天花了多少积分，随时断开。
@@ -58,7 +58,7 @@ Claude 网页版、ChatGPT 这类在云端连接的客户端还没有测试。
 
 ### 积分
 
-- 读论文、理解你的要求、写要点，用的是你自己 AI 助手的额度。Yila 只在这些成品上扣 Yila 积分，每次都告诉你扣了多少：画图或改图一般每张 300（图存进项目后才扣）；检索文献每个有结果的来源 30；查专利查到了每次 30；核验每条 10；交给 Yila 的任务按实际用量扣，不超过你给的上限。查找、排版、文献库和笔记免费。查基金不扣积分，用的是你在 Yila 基金库的每日搜索次数，和网站共用。
+- 读论文、理解你的要求、写要点，用的是你自己 AI 助手的额度。Yila 只在这些成品上扣 Yila 积分，每次都告诉你扣了多少：画图或改图一般每张 300（图存进项目后才扣）；检索文献每个有结果的来源 30；查专利查到了每次 30；核验每条 10；交给 Yila 的任务按实际用量扣，不超过你给的上限。查找、排版、文献库和笔记免费。查基金不扣积分，占你在 Yila 基金库的每日搜索次数和每月项目数，和网站共用。
 - 同一个请求只扣一次；失败或取消的任务不扣积分。
 - 画出的图存在你自己的 Yila 账号里，在网页上能接着看、接着改。
 
@@ -127,7 +127,7 @@ Server URL: `https://yila.ai/api/mcp` (Streamable HTTP, OAuth)
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Codex**         | `codex plugin marketplace add Yila-AI/yila-plugins`, then `codex plugin add yila@yila-plugins`<br>Connection only, without the skills: `codex mcp add yila --url https://yila.ai/api/mcp` |
 | **Claude Code**   | `claude plugin marketplace add Yila-AI/yila-plugins`, then `claude plugin install yila@yila-plugins`<br>Connection only: `claude mcp add --transport http yila https://yila.ai/api/mcp` |
-| **WorkBuddy**     | Connectors → Custom connector → Configure MCP, then paste: `{"mcpServers":{"yila":{"type":"streamableHttp","url":"https://yila.ai/api/mcp"}}}`                                     |
+| **WorkBuddy**     | Connectors → Custom connector → Configure MCP, then paste: `{"mcpServers":{"yila":{"type":"http","url":"https://yila.ai/api/mcp"}}}`                                     |
 | **Other clients** | Add a remote HTTP MCP server with the URL above                                                                                                                                      |
 
 On first use your browser opens Yila's sign-in and authorization page: check the account and select **Allow**. In **Settings → Connected agents** on the Yila website you can see what each agent spent in the last 30 days and disconnect it at any time.
@@ -136,7 +136,7 @@ Cloud-connected clients such as Claude on the web and ChatGPT have not been test
 
 ### Credits
 
-- Reading papers, understanding your request and writing the outline use your own agent's quota. Yila charges Yila credits only for these results, and every result says what it charged: a figure or figure edit usually 300 (only once it is saved in your project); a literature search 30 for each source that returns papers; a patent search 30 when it finds patents; a reference check 10 each; a task handed to Yila by actual usage, never above the cap you set. Lookup, formatting, the library and notes are free. A grant search costs no credits; it uses your daily searches in the Yila grants library, shared with the website.
+- Reading papers, understanding your request and writing the outline use your own agent's quota. Yila charges Yila credits only for these results, and every result says what it charged: a figure or figure edit usually 300 (only once it is saved in your project); a literature search 30 for each source that returns papers; a patent search 30 when it finds patents; a reference check 10 each; a task handed to Yila by actual usage, never above the cap you set. Lookup, formatting, the library and notes are free. A grant search costs no credits; it uses your daily searches and monthly projects in the Yila grants library, shared with the website.
 - The same request is never charged twice; failed or cancelled jobs charge nothing.
 - Your figures stay in your own Yila account, ready to view and continue on the web.
 
