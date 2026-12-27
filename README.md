@@ -36,7 +36,7 @@
 **整件事交给 Yila 跑**
 
 - 深度检索、带真实引用的完整综述、PPT、学术海报、数据分析：Yila 自己的研究 Agent 在你的账号里跑（网站的任务列表里能看到），跑完把回复和文件交回给你的助手。
-- 你给一个积分上限，按实际用量扣，到上限就暂停；跑完还能接着让它改。
+- 按实际用量扣积分；你说了最多花多少，就按你说的停。跑完还能接着让它改。
 - Yila 中途提问时，在任务页里回答。
 
 **还没接入插件**：上传你自己的文件给 Yila 读，目前在 Yila 网页里用。
@@ -58,7 +58,7 @@ Claude 网页版、ChatGPT 这类在云端连接的客户端还没有测试。
 
 ### 积分
 
-- 读论文、理解你的要求、写要点，用的是你自己 AI 助手的额度。Yila 只在这些成品上扣 Yila 积分，每次都告诉你扣了多少：画图或改图一般每张 300（图存进项目后才扣）；检索文献每个有结果的来源 30；查专利查到了每次 30；核验每条 10；交给 Yila 的任务按实际用量扣，不超过你给的上限。查找、排版、文献库和笔记免费。查基金不扣积分，占你在 Yila 基金库的每日搜索次数和每月项目数，和网站共用。
+- 读论文、理解你的要求、写要点，用的是你自己 AI 助手的额度。Yila 只在这些成品上扣 Yila 积分，每次都告诉你扣了多少：画图或改图一般每张 300（图存进项目后才扣）；检索文献每个有结果的来源 30；查专利查到了每次 30；核验每条 10；交给 Yila 的任务按实际用量扣，你说了最多花多少，就按你说的停。查找、排版、文献库和笔记免费。查基金不扣积分，占你在 Yila 基金库的每日搜索次数和每月项目数，和网站共用。
 - 同一个请求只扣一次；失败或取消的任务不扣积分。
 - 画出的图存在你自己的 Yila 账号里，在网页上能接着看、接着改。
 
@@ -114,7 +114,7 @@ Use [Yila](https://yila.ai) for research inside your AI agent ([overview](https:
 **Hand whole jobs to Yila**
 
 - A deep literature search, a full review with real citations, a slide deck, an academic poster, a data analysis: Yila's own research agent runs it in your account (it shows in your task list on the website) and hands its answer and files back to your agent.
-- You set a credit cap; the task is charged by actual usage and pauses at the cap. You can keep asking for changes afterwards.
+- Charged by actual usage. Tell your agent the most to spend, and Yila stops there. You can keep asking for changes afterwards.
 - When Yila asks a question along the way, you answer it on the task page.
 
 **Not yet in the plugin:** uploading your own files for Yila to read; use the Yila web app for now.
@@ -136,7 +136,7 @@ Cloud-connected clients such as Claude on the web and ChatGPT have not been test
 
 ### Credits
 
-- Reading papers, understanding your request and writing the outline use your own agent's quota. Yila charges Yila credits only for these results, and every result says what it charged: a figure or figure edit usually 300 (only once it is saved in your project); a literature search 30 for each source that returns papers; a patent search 30 when it finds patents; a reference check 10 each; a task handed to Yila by actual usage, never above the cap you set. Lookup, formatting, the library and notes are free. A grant search costs no credits; it uses your daily searches and monthly projects in the Yila grants library, shared with the website.
+- Reading papers, understanding your request and writing the outline use your own agent's quota. Yila charges Yila credits only for these results, and every result says what it charged: a figure or figure edit usually 300 (only once it is saved in your project); a literature search 30 for each source that returns papers; a patent search 30 when it finds patents; a reference check 10 each; a task handed to Yila by actual usage, and if you name a limit, Yila stops there. Lookup, formatting, the library and notes are free. A grant search costs no credits; it uses your daily searches and monthly projects in the Yila grants library, shared with the website.
 - The same request is never charged twice; failed or cancelled jobs charge nothing.
 - Your figures stay in your own Yila account, ready to view and continue on the web.
 

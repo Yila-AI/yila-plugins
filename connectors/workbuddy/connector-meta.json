@@ -8,7 +8,7 @@
   "source": "yila",
   "type": "mcp",
   "auth_mode": "server-side",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "minWorkbuddyVersion": "4.24.0",
   "examples_zh": [
     "根据附件论文，用 Yila 画一张 16:9 的图形摘要",
